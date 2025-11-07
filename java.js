@@ -15,3 +15,21 @@ console.log(calcTotalCost(price, quantity, taxRate));
 
 
 // Task Task 3: Functions with Conditional Logic
+let age = 300
+let isEmployed = true
+
+function checkEli (age, isEmployed) {
+    if (age >= 18 && isEmployed) {
+        return "you are eligible";
+
+    } else if ( age >= 18 && !isEmployed) {
+        return "you are conditionally eligible"; 
+
+    } else if (age < 18 ) {
+        return "you are not eligible";
+        
+    } else {
+        return "naw, playa";
+    }
+}
+console.log(checkEli(age, isEmployed))
